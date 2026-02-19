@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.869ee58a.css",
-    "main.js": "/static/js/main.04743baa.js",
+    "main.js": "/static/js/main.4de42e98.js",
     "static/media/green-portal.png": "/static/media/green-portal.a218ca229093de6f08d2.png",
     "static/media/widget-logo.png": "/static/media/widget-logo.42c8df0b92603ef2e2e2.png",
     "static/media/male.svg": "/static/media/male.42d01c2c5e1d7025a594642a761f1939.svg",
@@ -12,10 +12,10 @@
     "static/media/female.svg": "/static/media/female.02f202d68bdd63c12690625cf6aec3fd.svg",
     "static/media/arrow-down.svg": "/static/media/arrow-down.ddfc8d07ddcb0e85b106281235942c24.svg",
     "main.869ee58a.css.map": "/static/css/main.869ee58a.css.map",
-    "main.04743baa.js.map": "/static/js/main.04743baa.js.map"
+    "main.4de42e98.js.map": "/static/js/main.4de42e98.js.map"
   },
   "entrypoints": [
     "static/css/main.869ee58a.css",
-    "static/js/main.04743baa.js"
+    "static/js/main.4de42e98.js"
   ]
 }
